@@ -89,9 +89,9 @@ int main() {
         case 2:
             taskPrimeNumbers();
             break;
-            void main() {
-                printf("Hello world");
-            }
+        case 20:
+            taskSumDigits();
+            break;
         case 0:
             printf("Выход из программы.\n");
             break;
