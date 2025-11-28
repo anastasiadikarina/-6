@@ -89,7 +89,7 @@ int main() {
         case 2:
             taskPrimeNumbers();
             break;
-        case 3:
+        case 5:
             taskSumDigits();
             break;
         case 0:
