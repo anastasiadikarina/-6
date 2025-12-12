@@ -64,7 +64,9 @@ void taskSumDigits() {
     printf("\n");
 }
 
-
+void main() {
+    printf("Hello world");
+}
 
 int main() {
 
