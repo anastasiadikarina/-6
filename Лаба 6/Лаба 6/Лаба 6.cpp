@@ -110,6 +110,6 @@ void main() {
     printf("Hello world");
 }
 
-void main() {
-    printf("Hello world");
-}
+//void main() {
+//    printf("Hello world");
+//}
